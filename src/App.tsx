@@ -34,11 +34,12 @@ import {
 const LINKS = {
   githubPrimary: 'https://github.com/Ujwal-kumar-swain-2004',
   githubArchive: 'https://github.com/Ujwal-kumar-swain-2005',
-  linkedin: '#',
+  linkedin: '',
   email: 'mailto:your.email@example.com',
   resume: '/Ujwal-Kumar-Swain-Resume.pdf',
-  codeforces: '#',
-  leetcode: '#',
+  codeforces: 'https://codeforces.com/profile/ujwalcoderhunter',
+  leetcode: 'https://leetcode.com/u/ujwalkumarswain/',
+  geekforgeeks:'https://www.geeksforgeeks.org/profile/ujwalswpwqz',
 }
 
 type Project = {
