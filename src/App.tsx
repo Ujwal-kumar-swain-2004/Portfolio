@@ -34,7 +34,7 @@ import {
 const LINKS = {
   githubPrimary: 'https://github.com/Ujwal-kumar-swain-2004',
   githubArchive: 'https://github.com/Ujwal-kumar-swain-2005',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/ujwal-swain-2839732b1/',
   email: 'mailto:your.email@example.com',
   resume: '/Ujwal-Kumar-Swain-Resume.pdf',
   codeforces: 'https://codeforces.com/profile/ujwalcoderhunter',
@@ -82,7 +82,7 @@ const projects: Project[] = [
     description:
       'Room-based messaging with WebSocket and STOMP, file sharing, reactions, collaborative whiteboards, secure authentication, and AI chat assistance.',
     tech: ['Spring Boot', 'React', 'WebSocket', 'STOMP', 'MongoDB', 'Spring AI', 'JWT'],
-    github: '#',
+    github: 'https://github.com/Ujwal-kumar-swain-2004/discord-clone',
     demo: '#',
   },
   {
@@ -109,6 +109,31 @@ const projects: Project[] = [
     tech: ['Python', 'NLP', 'Machine Learning', 'Topic Modelling'],
     github: 'https://github.com/Ujwal-kumar-swain-2005/topic_modelling_nlp',
   },
+  {
+    title: 'Team Optimization Portal (TOP)',
+    eyebrow: 'Machine learning & text intelligence',
+    description:
+      'Team Optimization Portal (TOP)—an enterprise-grade Developer Intelligence & Incident Response Workspace. TOP is engineered to convert complex, jargon-heavy developer database rows, stack trace logs, and pipeline events into highly structured, plain-English summaries for developers and managers alike.',
+    tech: ['Python', 'NLP', 'Machine Learning','Javascript'],
+    github: 'https://github.com/Ujwal-kumar-swain-2004/TeamOptimization',
+  },
+  {
+    title: 'Credit Card Fraud Detection',
+    eyebrow: 'Machine learning & text intelligence',
+    description:
+      'This project uses machine learning to detect fraudulent credit card transactions. It downloads the real OpenML credit card fraud dataset on the first run and caches it in data/creditcard_openml.csv.',
+    tech: ['Python', 'ML', 'Machine Learning', 'CSV FILE'],
+    github: 'https://github.com/Ujwal-kumar-swain-2004/Fraud_Credit_system',
+  },
+  {
+    title: 'AI Student Fitness & Diet Planner',
+    eyebrow: 'Machine learning & text intelligence',
+    description:
+      'A production-oriented full-stack fitness planning product for students. It combines a premium responsive React experience with a secured Spring Boot API, structured Gemini plan generation, progress tracking, health warnings, plan history, and PDF exports.',
+    tech: ['PostgreSQL/Neon in production','Spring Boot 3.5','Spring Ai',' React 19, Vite, TypeScript,'],
+    github: 'https://github.com/Ujwal-kumar-swain-2004/Fitness_APP',
+  }
+  
 ]
 
 const skillGroups: { title: string; icon: LucideIcon; skills: string[] }[] = [
