@@ -591,6 +591,70 @@ button {
   font-weight: 600;
 }
 
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.certification-card {
+  min-height: 230px;
+  padding: 24px;
+  border-radius: 15px;
+  transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(103, 232, 249, 0.23);
+}
+
+.certification-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 38px;
+}
+
+.certification-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 8px;
+  border: 1px solid rgba(96, 165, 250, 0.16);
+  border-radius: 999px;
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.06);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.certification-category {
+  display: block;
+  margin-bottom: 9px;
+  color: #67e8f9;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.certification-card h3 {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 17px;
+  letter-spacing: -0.025em;
+}
+
+.certification-card p {
+  margin: 11px 0 0;
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -964,6 +1028,7 @@ button {
   .hero-console { width: min(100%, 650px); }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .certifications-grid { grid-template-columns: repeat(2, 1fr); }
   .github-strip { align-items: flex-start; flex-direction: column; }
   .contact-grid { gap: 42px; padding: 42px; }
 }
@@ -1010,8 +1075,9 @@ button {
   .section-heading { margin-bottom: 32px; }
   .about-copy { padding: 25px; }
   .about-copy > p:first-child { font-size: 16px; }
-  .skills-grid, .projects-grid, .achievement-grid { grid-template-columns: 1fr; }
+  .skills-grid, .certifications-grid, .projects-grid, .achievement-grid { grid-template-columns: 1fr; }
   .skill-card { min-height: auto; }
+  .certification-card { min-height: auto; }
   .project-card { min-height: 420px; padding: 24px; }
   .project-topline { margin-bottom: 40px; }
   .github-strip { padding: 22px; }

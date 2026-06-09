@@ -4,6 +4,8 @@ import {
   ArrowDown,
   ArrowRight,
   Award,
+  BadgeCheck,
+  BookOpenCheck,
   BrainCircuit,
   BriefcaseBusiness,
   CheckCircle2,
@@ -18,6 +20,7 @@ import {
   Linkedin,
   Mail,
   Menu,
+  Network,
   Server,
   ShieldCheck,
   Sparkles,
@@ -57,7 +60,7 @@ const projects: Project[] = [
       'A full-stack finance platform for expense tracking, budgeting, recurring transactions, family expense sharing, settlements, AI-powered insights, and analytics dashboards.',
     tech: ['Spring Boot', 'React', 'PostgreSQL', 'Spring Security', 'JWT', 'Spring AI', 'Docker'],
     github: 'https://github.com/Ujwal-kumar-swain-2004/Money_Manager',
-    demo: '#',
+    demo: 'https://money-manager-eight-smoky.vercel.app/home',
     caseStudy: '#',
     featured: true,
   },
@@ -68,7 +71,7 @@ const projects: Project[] = [
       'A real-time video chat product with WebRTC matchmaking, moderation, reporting, banning, and rate limiting built for safe, low-latency conversations.',
     tech: ['React', 'TypeScript', 'Spring Boot', 'PostgreSQL', 'Redis', 'Socket.IO', 'WebRTC', 'Docker'],
     github: 'https://github.com/Ujwal-kumar-swain-2004/echotalk',
-    demo: '#',
+    demo: 'https://echotalk-seven.vercel.app/',
     caseStudy: '#',
     featured: true,
   },
@@ -87,7 +90,7 @@ const projects: Project[] = [
     description:
       'A microservices-based backend with service discovery, centralized routing, identity management, asynchronous messaging, and containerized services.',
     tech: ['Spring Boot', 'Microservices', 'Eureka', 'API Gateway', 'Keycloak', 'RabbitMQ', 'Docker'],
-    github: '#',
+    github: 'https://github.com/Ujwal-kumar-swain-2005/salon-appointment-system',
   },
   {
     title: 'Stock Management',
@@ -103,7 +106,7 @@ const projects: Project[] = [
     description:
       'An NLP project for discovering latent themes in document collections through text preprocessing, feature extraction, and topic modelling workflows.',
     tech: ['Python', 'NLP', 'Machine Learning', 'Topic Modelling'],
-    github: '#',
+    github: 'https://github.com/Ujwal-kumar-swain-2005/topic_modelling_nlp',
   },
 ]
 
@@ -124,7 +127,19 @@ const skillGroups: { title: string; icon: LucideIcon; skills: string[] }[] = [
   },
 ]
 
-const navItems = ['About', 'Skills', 'Projects', 'Achievements', 'Contact']
+const certifications = [
+  { title: 'CCNA 1', subtitle: 'Introduction to Networks', category: 'Networking' },
+  { title: 'CCNA 2', subtitle: 'Switching, Routing & Wireless Essentials', category: 'Networking' },
+  { title: 'CCNA 3', subtitle: 'Enterprise Networking, Security & Automation', category: 'Networking' },
+  { title: 'Networking Basics', subtitle: 'Core networking concepts and protocols', category: 'Networking' },
+  { title: 'Python 1', subtitle: 'Python programming fundamentals', category: 'Programming' },
+  { title: 'Python 2', subtitle: 'Intermediate Python programming', category: 'Programming' },
+  { title: 'Java Full Stack Developer', subtitle: 'End-to-end Java application development', category: 'Development' },
+  { title: 'Java DSA', subtitle: 'Data structures and algorithms with Java', category: 'Computer Science' },
+  {title:'C++',subtitle:'Core C++',category:'Computer Science'},
+]
+
+const navItems = ['About', 'Skills', 'Certifications', 'Projects', 'Achievements', 'Contact']
 
 function Reveal({ children, className = '', delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
   const reduceMotion = useReducedMotion()
@@ -352,6 +367,38 @@ function Skills() {
   )
 }
 
+function Certifications() {
+  return (
+    <section className="section container" id="certifications">
+      <SectionHeading
+        label="Learning roadmap"
+        title="Certifications I’m working toward."
+        description="A focused roadmap spanning networking, Python, Java full-stack development, and problem solving."
+      />
+      <div className="certifications-grid">
+        {certifications.map((certification, index) => {
+          const Icon = certification.category === 'Networking' ? Network : BookOpenCheck
+          return (
+            <Reveal
+              className="certification-card glass-card"
+              key={certification.title}
+              delay={(index % 4) * 0.05}
+            >
+              <div className="certification-topline">
+                <div className="icon-box"><Icon size={20} /></div>
+                <span className="certification-status"><BadgeCheck size={13} /> Planned</span>
+              </div>
+              <span className="certification-category">{certification.category}</span>
+              <h3>{certification.title}</h3>
+              <p>{certification.subtitle}</p>
+            </Reveal>
+          )
+        })}
+      </div>
+    </section>
+  )
+}
+
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   return (
     <Reveal className={`project-card glass-card ${project.featured ? 'project-featured' : ''}`} delay={(index % 2) * 0.08}>
@@ -506,6 +553,7 @@ export default function App() {
         <Hero />
         <About />
         <Skills />
+        <Certifications />
         <Projects />
         <Achievements />
         <ResumeCTA />
